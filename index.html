@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surat Sementara - Trustary</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: white; }
+        .glass { background: rgba(30, 41, 59, 0.7); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center p-4">
+    <div class="w-full max-w-md flex justify-between items-center mb-8 mt-4">
+        <div class="flex items-center gap-2">
+            <div class="bg-blue-600 p-2 rounded-lg">
+                <i class="fas fa-envelope-open-text text-xl"></i>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg leading-tight">Surat Sementara</h1>
+                <p class="text-xs text-gray-400">@trustary.my.id</p>
+            </div>
+        </div>
+        <button class="text-yellow-400 text-xl"><i class="fas fa-moon"></i></button>
+    </div>
+
+    <div class="w-full max-w-md glass rounded-2xl p-6 shadow-2xl">
+        <div class="flex border-b border-gray-700 mb-6">
+            <button class="pb-2 px-4 border-b-2 border-blue-500 text-blue-400 font-medium">
+                <i class="fas fa-inbox mr-2"></i>Lihat Kotak Masuk
+            </button>
+            <button class="pb-2 px-4 text-gray-500 font-medium">
+                <i class="fas fa-user-shield mr-2"></i>Admin
+            </button>
+        </div>
+
+        <p class="text-sm text-gray-400 mb-4 text-center">Masukkan email yang sudah ada untuk melihat kotak masuk.</p>
+        
+        <div class="relative mb-4">
+            <input type="text" placeholder="nama belakang" class="w-full bg-slate-900 border border-gray-700 rounded-xl py-4 px-4 text-white focus:outline-none focus:border-blue-500">
+            <span class="absolute right-4 top-4 text-gray-500">@trustary.my.id</span>
+        </div>
+
+        <div class="flex gap-2">
+            <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition-all flex items-center justify-center gap-2">
+                <i class="fas fa- mailbox"></i> Lihat Kotak Masuk
+            </button>
+            <button class="bg-slate-800 hover:bg-slate-700 p-4 rounded-xl text-gray-400">
+                <i class="fas fa-sync-alt"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="w-full max-w-md mt-8 text-center">
+        <h2 class="font-bold mb-6 text-gray-300">Cara Menggunakan</h2>
+        <div class="space-y-4">
+            <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-xl text-left">
+                <div class="bg-slate-700 h-10 w-10 flex items-center justify-center rounded-lg font-bold text-blue-400">1</div>
+                <div>
+                    <p class="font-bold text-sm">Masukkan Email</p>
+                    <p class="text-xs text-gray-400">Ketik nama pengguna email</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4 bg-slate-800/50 p-4 rounded-xl text-left">
+                <div class="bg-slate-700 h-10 w-10 flex items-center justify-center rounded-lg font-bold text-blue-400">2</div>
+                <div>
+                    <p class="font-bold text-sm">Lihat Kotak Masuk</p>
+                    <p class="text-xs text-gray-400">Klik tombol Lihat Kotak Masuk</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
